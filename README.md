@@ -1,5 +1,7 @@
 # WebBrief AI
 
+**Live Demo:** [https://webbrief-ai-ten.vercel.app/](https://webbrief-ai-ten.vercel.app/)
+
 **WebBrief AI** is a full-stack web content extraction and AI summarization application built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Cheerio, and the Google Gemini API (`@google/genai`). Users paste any public `http://` or `https://` webpage URL, and the server safely fetches and parses the primary readable text before generating a concise executive summary and key takeaways.
 
 ---
@@ -21,19 +23,17 @@ Reading long-form articles, technical documentation, and reports across the mode
 
 ## Screenshots
 
-Screenshots will be added after GitHub publication and deployment:
+### Desktop Homepage (`1280x800`)
 
-### Desktop View — Editorial Brief & URL Reader
+![WebBrief AI Desktop Homepage](public/screenshots/desktop.png)
 
-> **[Placeholder — Desktop View (`1280x800`)]**
->
-> Shows the WebBrief AI navigation bar, hero section, URL input bar, and generated AI Brief with Summary and numbered Key Takeaways (`docs/screenshots/desktop-brief.png`).
+### Live Gemini Summary Result (`1280x800`)
 
-### Mobile View — Responsive Single-Column Layout
+![WebBrief AI Generated Summary Result](public/screenshots/summary-result.png)
 
-> **[Placeholder — Mobile View (`390x844`)]**
->
-> Shows the stacked URL input controls, sample links, and responsive AI Brief reading sheet (`docs/screenshots/mobile-brief.png`).
+### Mobile Responsive View (`390x844`)
+
+![WebBrief AI Mobile View](public/screenshots/mobile.png)
 
 ---
 
@@ -83,6 +83,11 @@ webbrief-ai/
 ├── package-lock.json
 ├── package.json
 ├── tsconfig.json
+├── public/
+│   └── screenshots/
+│       ├── desktop.png
+│       ├── mobile.png
+│       └── summary-result.png
 └── src/
     ├── app/
     │   ├── api/
